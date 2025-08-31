@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>ร้านขายไอดี</title>
+<style>
+    body { font-family: Arial; background-color: #f0f0f0; text-align:center; margin:0; padding:0; }
+    header { background-color:#2b7de9; color:white; padding:20px; }
+    h1 { margin:0; }
+    .product { background:white; margin:20px auto; padding:20px; border-radius:10px; width:90%; max-width:400px; }
+    button { padding:10px 20px; font-size:16px; margin-top:10px; cursor:pointer; border:none; border-radius:5px; background:#2b7de9; color:white; }
+    button:hover { background:#1a5bb8; }
+</style>
+</head>
+<body>
+
+<header>
+    <h1>ร้านขายไอดี</h1>
+</header>
+
+<div class="product">
+    <h2>ไอดีเกม ABC</h2>
+    <p>ราคา: 150 บาท</p>
+    <button onclick="buy('ไอดีเกม ABC', 150)">ซื้อเลย</button>
+</div>
+
+<div class="product">
+    <h2>ไอดีเกม XYZ</h2>
+    <p>ราคา: 200 บาท</p>
+    <button onclick="buy('ไอดีเกม XYZ', 200)">ซื้อเลย</button>
+</div>
+
+<!-- ปุ่มกลับหน้าแรก -->
+<button onclick="window.location.href='index.html'">กลับหน้าแรก</button>
+
+<script>
+function buy(name, price) {
+    alert("คุณเลือกซื้อ: " + name + "\nราคา: " + price + " บาท\nติดต่อ Line หรือ WhatsApp เพื่อชำระเงิน");
+}
+</script>
+
+</body>
+</html>
